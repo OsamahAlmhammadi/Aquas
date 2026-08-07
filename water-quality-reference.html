@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>منبع الجودة | Quality Source — مرجع جودة صناعة المياه</title>
+
+<meta name="theme-color" content="#0b2b2c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="منبع الجودة">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230b2b2c'/%3E%3Cpath d='M50 18c14 18 22 30 22 42a22 22 0 1 1-44 0c0-12 8-24 22-42z' fill='%23e4c97a'/%3E%3C/svg%3E">
+<link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%22%D9%85%D9%86%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AC%D9%88%D8%AF%D8%A9%22%2C%22short_name%22%3A%22%D9%85%D9%86%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AC%D9%88%D8%AF%D8%A9%22%2C%22start_url%22%3A%22.%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%230b2b2c%22%2C%22theme_color%22%3A%22%230b2b2c%22%2C%22dir%22%3A%22rtl%22%2C%22lang%22%3A%22ar%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%2C%253Csvg%2520xmlns%253D%2527http%253A%252F%252Fwww.w3.org%252F2000%252Fsvg%2527%2520viewBox%253D%25270%25200%2520100%2520100%2527%253E%253Crect%2520width%253D%2527100%2527%2520height%253D%2527100%2527%2520rx%253D%252720%2527%2520fill%253D%2527%25230b2b2c%2527%252F%253E%253Cpath%2520d%253D%2527M50%252018c14%252018%252022%252030%252022%252042a22%252022%25200%25201%25201-44%25200c0-12%25208-24%252022-42z%2527%2520fill%253D%2527%2523e4c97a%2527%252F%253E%253C%252Fsvg%253E%22%2C%22sizes%22%3A%22any%22%2C%22type%22%3A%22image%2Fsvg%2Bxml%22%7D%5D%7D">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0b2b2c;
+    --bg-alt:#0f3638;
+    --card:#123f41;
+    --gold:#c8a24a;
+    --gold-soft:#e4c97a;
+    --ink:#eef3f2;
+    --ink-dim:#a9c2c0;
+    --line:#1e5254;
+    --accent-blue:#5aa9ad;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:
+      radial-gradient(circle at 15% 0%, rgba(90,169,173,0.12), transparent 45%),
+      radial-gradient(circle at 90% 100%, rgba(200,162,74,0.10), transparent 40%),
+      var(--bg);
+    color:var(--ink);
+    font-family:'Tajawal', sans-serif;
+    min-height:100vh;
+  }
+  header{
+    padding:56px 24px 32px;
+    text-align:center;
+    border-bottom:1px solid var(--line);
+    position:relative;
+  }
+  .eyebrow{
+    font-family:'IBM Plex Mono', monospace;
+    letter-spacing:.18em;
+    font-size:11px;
+    color:var(--accent-blue);
+    text-transform:uppercase;
+  }
+  h1{
+    font-size:clamp(30px,5vw,46px);
+    font-weight:900;
+    margin:10px 0 6px;
+    color:var(--gold-soft);
+  }
+  .sub{
+    color:var(--ink-dim);
+    font-size:15px;
+    max-width:620px;
+    margin:0 auto;
+    line-height:1.9;
+  }
+  .tags{
+    margin-top:18px;
+    display:flex;
+    gap:8px;
+    justify-content:center;
+    flex-wrap:wrap;
+  }
+  .tag{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11px;
+    border:1px solid var(--line);
+    color:var(--ink-dim);
+    padding:4px 10px;
+    border-radius:20px;
+  }
+  .toolbar{
+    max-width:760px;
+    margin:28px auto 0;
+    padding:0 20px;
+    display:flex;
+    gap:10px;
+  }
+  .search{
+    flex:1;
+    background:var(--bg-alt);
+    border:1px solid var(--line);
+    color:var(--ink);
+    padding:14px 18px;
+    border-radius:12px;
+    font-family:'Tajawal',sans-serif;
+    font-size:15px;
+    outline:none;
+  }
+  .search:focus{border-color:var(--accent-blue);}
+  .btn{
+    background:transparent;
+    border:1px solid var(--gold);
+    color:var(--gold-soft);
+    padding:0 18px;
+    border-radius:12px;
+    font-family:'Tajawal',sans-serif;
+    font-size:14px;
+    cursor:pointer;
+    white-space:nowrap;
+    transition:.2s;
+  }
+  .btn:hover{background:var(--gold);color:var(--bg);}
+  .btn.active{background:var(--gold);color:var(--bg);}
+
+  .icon-btn{
+    flex-shrink:0;
+    width:48px;
+    height:48px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:var(--bg-alt);
+    border:1px solid var(--line);
+    border-radius:12px;
+    font-size:19px;
+    cursor:pointer;
+    transition:.2s;
+  }
+  .icon-btn:hover, .icon-btn.active{border-color:var(--gold);background:rgba(200,162,74,0.12);}
+
+  .quicknav{
+    position:sticky;
+    top:0;
+    z-index:40;
+    display:flex;
+    gap:6px;
+    max-width:760px;
+    margin:18px auto 0;
+    padding:8px 14px;
+    background:rgba(11,43,44,0.92);
+    backdrop-filter:blur(10px);
+    -webkit-backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .qn-btn{
+    flex:1;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:6px;
+    background:transparent;
+    border:1px solid transparent;
+    color:var(--ink-dim);
+    font-family:'Tajawal',sans-serif;
+    font-size:12.5px;
+    font-weight:700;
+    padding:9px 6px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:.2s;
+    white-space:nowrap;
+  }
+  .qn-btn span{font-size:15px;}
+  .qn-btn.active{background:var(--gold);color:var(--bg);}
+  .qn-btn:not(.active):hover{background:var(--bg-alt);color:var(--ink);}
+
+  .counter{
+    max-width:760px;
+    margin:14px auto 0;
+    padding:0 22px;
+    color:var(--ink-dim);
+    font-size:12.5px;
+    font-family:'IBM Plex Mono', monospace;
+  }
+  main{
+    max-width:760px;
+    margin:18px auto 90px;
+    padding:0 20px;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+  }
+  .term{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:18px 20px;
+    cursor:pointer;
+    transition:.2s;
+  }
+  .term:hover{border-color:var(--accent-blue);}
+  .term-head{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:12px;
+  }
+  .term-name{
+    font-weight:700;
+    font-size:16.5px;
+    color:var(--ink);
+  }
+  .term-en{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11.5px;
+    color:var(--accent-blue);
+    letter-spacing:.02em;
+  }
+  .term-num{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11px;
+    color:var(--gold);
+    border:1px solid var(--line);
+    border-radius:50%;
+    width:26px;height:26px;
+    display:flex;align-items:center;justify-content:center;
+    flex-shrink:0;
+  }
+  .term-def{
+    max-height:0;
+    overflow:hidden;
+    transition:max-height .3s ease;
+    color:var(--ink-dim);
+    font-size:14.5px;
+    line-height:1.95;
+  }
+  .term.open .term-def{max-height:420px;margin-top:12px;}
+  .term.hidden{display:none;}
+  .example{
+    margin-top:10px;
+    padding:10px 14px;
+    background:rgba(200,162,74,0.08);
+    border-right:2px solid var(--gold);
+    border-radius:6px;
+    font-size:13.5px;
+    color:var(--gold-soft);
+  }
+  .example b{color:var(--gold);font-weight:700;}
+  .quiz-mode .term-name, .quiz-mode .term-en{filter:blur(5px);}
+  .quiz-mode .term.open .term-name, .quiz-mode .term.open .term-en{filter:none;}
+  .labs{
+    border-top:1px solid var(--line);
+    background:var(--bg-alt);
+  }
+  .labs-inner{
+    max-width:760px;
+    margin:0 auto;
+    padding:48px 20px 10px;
+  }
+  .labs-head h2{
+    font-size:clamp(22px,4vw,28px);
+    color:var(--gold-soft);
+    margin:8px 0 8px;
+    font-weight:900;
+  }
+  .table-wrap{margin-top:20px;}
+  .qc-table{
+    width:100%;
+    border-collapse:collapse;
+    font-size:14px;
+    background:var(--card);
+    border-radius:12px;
+    overflow:hidden;
+  }
+  .qc-table th{
+    background:rgba(200,162,74,0.12);
+    color:var(--gold-soft);
+    font-family:'IBM Plex Mono', monospace;
+    font-weight:500;
+    font-size:11.5px;
+    letter-spacing:.03em;
+    text-align:center;
+    padding:12px 8px;
+    border-bottom:1px solid var(--line);
+  }
+  .qc-table td{
+    text-align:center;
+    padding:11px 8px;
+    border-bottom:1px solid var(--line);
+    color:var(--ink);
+  }
+  .qc-table td:first-child{
+    text-align:right;
+    color:var(--ink-dim);
+  }
+  .qc-table tr:last-child td{border-bottom:none;}
+  .qc-table td.reject{
+    color:#e07a6b;
+    font-weight:700;
+    font-size:12.5px;
+  }
+  .note{
+    font-size:12px;
+    color:var(--ink-dim);
+    margin-top:10px;
+    line-height:1.8;
+  }
+  .risk-grid{
+    margin-top:22px;
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
+    gap:12px;
+  }
+  .risk-card{
+    background:linear-gradient(145deg, rgba(224,122,107,0.08), rgba(200,162,74,0.06));
+    border:1px solid rgba(224,122,107,0.35);
+    border-radius:12px;
+    overflow:hidden;
+  }
+  .risk-head{
+    width:100%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:10px;
+    background:none;
+    border:none;
+    padding:15px 16px;
+    cursor:pointer;
+    text-align:right;
+    font-family:'Tajawal',sans-serif;
+  }
+  .risk-title{
+    margin:0;
+    font-weight:700;
+    font-size:14.5px;
+    color:var(--ink);
+  }
+  .risk-chevron{
+    flex-shrink:0;
+    font-size:18px;
+    color:var(--gold-soft);
+    transform:rotate(-90deg);
+    transition:transform .25s ease;
+  }
+  .risk-card.open .risk-chevron{transform:rotate(90deg);}
+  .risk-body{
+    max-height:0;
+    overflow:hidden;
+    transition:max-height .3s ease;
+    padding:0 16px;
+  }
+  .risk-card.open .risk-body{max-height:320px;padding:0 16px 16px;}
+  .risk-line{
+    margin:0 0 7px;
+    font-size:12.5px;
+    color:var(--ink-dim);
+    line-height:1.8;
+  }
+  .risk-line b{color:var(--ink);font-weight:600;}
+  .risk-line.risk-action{margin-bottom:0;}
+  .risk-line.risk-action b, .risk-line.risk-action{color:var(--accent-blue);}
+  .refs-list{
+    margin-top:22px;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+  }
+  .ref-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:14px;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:13px 16px;
+    text-decoration:none;
+    transition:.2s;
+  }
+  .ref-item:hover{border-color:var(--accent-blue);}
+  .ref-code{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11px;
+    color:var(--gold);
+    white-space:nowrap;
+    flex-shrink:0;
+  }
+  .ref-title{
+    color:var(--ink);
+    font-size:13.5px;
+    text-align:right;
+  }
+
+  footer{
+    text-align:center;
+    padding:26px;
+    color:var(--ink-dim);
+    font-size:12px;
+    border-top:1px solid var(--line);
+  }
+  .contact-links a{
+    color:var(--gold-soft);
+    text-decoration:none;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12px;
+  }
+  .contact-links a:hover{text-decoration:underline;}
+  .contact-links .dot{color:var(--ink-dim);margin:0 8px;}
+  @media print{
+    body{background:#fff;color:#000;}
+    header,.quicknav,.toolbar,.counter,footer,.btn,.icon-btn{display:none;}
+    .term{break-inside:avoid;border:1px solid #ccc;background:#fff;}
+    .term-def{max-height:none!important;color:#333;}
+    .term-name,.term-en{filter:none!important;color:#000;}
+    .example{background:#f7f2e6;color:#5c4a12;}
+    .risk-body{max-height:none!important;padding:0 16px 16px!important;}
+  }
+
+  /* ===== Mobile responsiveness ===== */
+  @media (max-width:640px){
+    header{padding:36px 16px 24px;}
+    h1{font-size:28px;}
+    .sub{font-size:13.5px;}
+    .tags{gap:6px;}
+    .tag{font-size:10px;padding:4px 9px;}
+
+    .toolbar{
+      margin-top:16px;
+      padding:0 16px;
+      gap:8px;
+    }
+    .search{
+      padding:13px 16px;
+      font-size:16px; /* يمنع تكبير Safari التلقائي عند التركيز */
+    }
+    .icon-btn{width:44px;height:44px;font-size:17px;}
+
+    .counter{padding:0 16px;}
+    main{padding:0 14px;margin-top:14px;margin-bottom:60px;}
+    .term{padding:15px 16px;border-radius:12px;}
+    .term-name{font-size:15px;}
+    .term-num{width:24px;height:24px;font-size:10px;}
+
+    .quicknav{padding:6px 10px;gap:4px;top:0;}
+    .qn-btn{font-size:10.5px;padding:8px 3px;gap:3px;}
+    .qn-btn span{font-size:14px;}
+
+    .labs-inner{padding:34px 16px 6px;}
+    .labs-head h2{font-size:19px;}
+
+    .qc-table{font-size:12.5px;}
+    .qc-table th, .qc-table td{padding:8px 5px;}
+    .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+    .qc-table{min-width:480px;}
+
+    .risk-grid{grid-template-columns:1fr;gap:10px;}
+    .risk-head{padding:14px 15px;}
+    .risk-title{font-size:13.5px;}
+    .risk-line{font-size:12px;}
+
+    .refs-list{gap:8px;}
+    .ref-item{
+      flex-direction:column;
+      align-items:flex-start;
+      gap:6px;
+      padding:14px 15px;
+    }
+    .ref-title{text-align:right;width:100%;}
+
+    footer{padding:20px 16px;font-size:11px;}
+    .contact-links a{font-size:12.5px;padding:6px 4px;display:inline-block;}
+  }
+
+  @media (hover:none){
+    .btn, .icon-btn, .qn-btn, .term, .ref-item, .search{-webkit-tap-highlight-color:transparent;}
+    .btn, .icon-btn, .term-num{min-height:38px;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="eyebrow">Water Quality Reference</div>
+  <h1>منبع الجودة</h1>
+  <p class="sub">مرجع بحث فوري لمصطلحات الجودة وسلامة المياه — SFDA · SASO · GSO · ISO 9001 · ISO 22000 · HACCP · WHO</p>
+  <div class="tags">
+    <span class="tag">50 مصطلحاً</span>
+    <span class="tag">مع أمثلة تطبيقية</span>
+    <span class="tag">دليل المخاطر عند الارتفاع</span>
+  </div>
+</header>
+
+<nav class="quicknav" id="quicknav">
+  <button class="qn-btn active" data-target="termsSection"><span>📚</span> المصطلحات</button>
+  <button class="qn-btn" data-target="limitsSection"><span>📊</span> الحدود الرسمية</button>
+  <button class="qn-btn" data-target="risksSection"><span>⚠️</span> دليل المخاطر</button>
+</nav>
+
+<div id="termsSection">
+  <div class="toolbar">
+    <input class="search" id="search" type="text" placeholder="ابحث عن مصطلح... (مثال: عكارة، RO، SFDA، ISO 9001)">
+    <button class="icon-btn" id="quizBtn" aria-label="وضع الاختبار" title="وضع الاختبار">🧠</button>
+    <button class="icon-btn" onclick="window.print()" aria-label="طباعة" title="طباعة">🖨️</button>
+  </div>
+  <div class="counter" id="counter"></div>
+
+  <main id="list"></main>
+</div>
+
+<section class="labs" id="limitsSection">
+  <div class="labs-inner">
+    <div class="labs-head">
+      <div class="eyebrow">Official Regulatory Limits</div>
+      <h2>الحدود الرسمية الإلزامية — SFDA / GSO 1025</h2>
+      <p class="sub" style="margin-bottom:0;">القيم الموحّدة الإلزامية المحددة في اللائحة الفنية للمواصفات والمقاييس (الهيئة العامة للغذاء والدواء) لمياه الشرب المعبأة، وتُفرض على جميع مصانع المياه في المملكة.</p>
+    </div>
+    <div class="table-wrap">
+      <table class="qc-table">
+        <thead>
+          <tr><th>العنصر</th><th>الرقم المعتمد</th><th>ملاحظات</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>الحديد Fe</td><td>حد أقصى: 0.3 mg/L</td><td>يُمنع تجاوز هذا الحد إطلاقاً</td></tr>
+          <tr><td>النترات NO₃</td><td>حد أقصى: 50 mg/L</td><td>حد إلزامي صريح لمنع التلوث الكيميائي</td></tr>
+          <tr><td>الأوزون O₃</td><td>0.1 – 0.5 ppm</td><td>التركيز المسموح به عند نقطة التعبئة مباشرة — يجب ألا يتجاوز 0.5</td></tr>
+          <tr><td>الكالسيوم Ca</td><td>حد أقصى: 75 mg/L</td><td>أعلى نسبة مسموحة بالأيونات</td></tr>
+          <tr><td>الصوديوم Na</td><td>حد أقصى: 20 mg/L</td><td>حد أقصى صريح لجميع مياه الشرب المعبأة</td></tr>
+          <tr><td>المغنيسيوم Mg</td><td>حد أقصى: 50 mg/L</td><td>يُحدد لضبط عسر الماء والخواص الكيميائية</td></tr>
+          <tr><td>الكلوريد Cl</td><td>حد أقصى: 200 mg/L</td><td>—</td></tr>
+          <tr><td>الكبريتات SO₄</td><td>حد أقصى: 200 mg/L</td><td>—</td></tr>
+          <tr><td>الفلورايد F</td><td>0.5 – 1.5 mg/L</td><td>حد أدنى 0.5 وحد أقصى 1.5 ملغ/لتر</td></tr>
+          <tr><td>البرومات BrO₃</td><td>حد أقصى: 10 µg/L (ppb)</td><td>ناتج تعقيم الأوزون — حدها الأقصى 10 أجزاء بالبليون</td></tr>
+          <tr><td>الأملاح الكلية TDS</td><td>100 – 500 mg/L (ppm)</td><td>النطاق الإلزامي الصريح لمياه الشرب المعبأة</td></tr>
+          <tr><td>الرقم الهيدروجيني pH</td><td>6.5 – 8.5</td><td>النطاق الإلزامي لجميع المصانع</td></tr>
+        </tbody>
+      </table>
+      <p class="note">💡 للإدخال السريع في النظام — عناصر لها نطاق (Min–Max): pH 6.5–8.5، TDS 100–500، الفلورايد 0.5–1.5، الأوزون 0.1–0.5 ppm. بقية العناصر (حديد، نترات، صوديوم، كالسيوم، مغنيسيوم، كلوريد 200، كبريتات 200، برومات): الرقم المدخل هو الحد الأقصى المسموح (Max Limit) فقط.</p>
+    </div>
+  </div>
+</section>
+
+<section class="labs" id="risksSection" style="border-top:1px solid var(--line);">
+  <div class="labs-inner">
+    <div class="labs-head">
+      <div class="eyebrow">Risk Impact Guide</div>
+      <h2>ماذا يحدث عند ارتفاع كل معيار؟</h2>
+      <p class="sub" style="margin-bottom:0;">تأثير تجاوز كل عنصر عن حده — صحياً وتشغيلياً — والإجراء الموصى به عند حدوثه</p>
+    </div>
+    <div class="risk-grid">
+      <div class="risk-card">
+        <button class="risk-head">
+          <span class="risk-title">⚠️ الأوزون / البرومات (O₃ / BrO₃)</span>
+          <span class="risk-chevron">›</span>
+        </button>
+        <div class="risk-body">
+          <p class="risk-line"><b>الحد المرجعي:</b> 10 ppb (للبرومات)</p>
+          <p class="risk-line"><b>المخاطر الصحية:</b> تكوّن مركب البرومات المسرطن (Group 2B) نتيجة أكسدة البرومايد.</p>
+          <p class="risk-line"><b>المخاطر التشغيلية:</b> تآكل المبخرات وزيادة أكسدة الخطوط.</p>
+          <p class="risk-line risk-action"><b>الإجراء:</b> تقليل حقن الأوزون / خفض تركيز البرومايد بالماء الخام.</p>
+        </div>
+      </div>
+      <div class="risk-card">
+        <button class="risk-head">
+          <span class="risk-title">⚠️ الفلورايد (Fluoride)</span>
+          <span class="risk-chevron">›</span>
+        </button>
+        <div class="risk-body">
+          <p class="risk-line"><b>الحد المرجعي:</b> 0.5 – 1.5 mg/L</p>
+          <p class="risk-line"><b>المخاطر الصحية:</b> تسمم الأسنان (Dental Fluorosis) وهشاشة العظام عند الارتفاع الشديد.</p>
+          <p class="risk-line"><b>المخاطر التشغيلية:</b> تأثير على التوازن الإلكتروليتي للمياه المعبأة.</p>
+          <p class="risk-line risk-action"><b>الإجراء:</b> ضبط نسبة التبريد/الخلط من الـ RO أو استخدام رزين مبادل أيوني.</p>
+        </div>
+      </div>
+      <div class="risk-card">
+        <button class="risk-head">
+          <span class="risk-title">⚠️ الكلوريد (Chloride)</span>
+          <span class="risk-chevron">›</span>
+        </button>
+        <div class="risk-body">
+          <p class="risk-line"><b>الحد المرجعي:</b> 200 mg/L</p>
+          <p class="risk-line"><b>المخاطر الصحية:</b> ارتفاع الضغط للمرضى وتغيّر طعم المياه لمالح.</p>
+          <p class="risk-line"><b>المخاطر التشغيلية:</b> تآكل شديد وصدأ للمعدات والستانلس ستيل (304/316).</p>
+          <p class="risk-line risk-action"><b>الإجراء:</b> زيادة كفاءة عزل الأملاح بأغطية التناضح العكسي (RO).</p>
+        </div>
+      </div>
+      <div class="risk-card">
+        <button class="risk-head">
+          <span class="risk-title">⚠️ الكبريتات (Sulfate)</span>
+          <span class="risk-chevron">›</span>
+        </button>
+        <div class="risk-body">
+          <p class="risk-line"><b>الحد المرجعي:</b> 200 mg/L</p>
+          <p class="risk-line"><b>المخاطر الصحية:</b> تأثير مسهل واضطرابات معوية للمستهلكين.</p>
+          <p class="risk-line"><b>المخاطر التشغيلية:</b> ترسبات كلسية صلبة جداً (CaSO₄) تعطل الأغشية والمبادلات.</p>
+          <p class="risk-line risk-action"><b>الإجراء:</b> غسيل كيميائي حامضي / معالجة أولية لعسرة المياه.</p>
+        </div>
+      </div>
+      <div class="risk-card">
+        <button class="risk-head">
+          <span class="risk-title">⚠️ النترات والنيتريت (Nitrate/Nitrite)</span>
+          <span class="risk-chevron">›</span>
+        </button>
+        <div class="risk-body">
+          <p class="risk-line"><b>الحد المرجعي:</b> 50 mg/L (نترات) / 3 mg/L (نيتريت)</p>
+          <p class="risk-line"><b>المخاطر الصحية:</b> متلازمة الطفل الأزرق (Methemoglobinemia) وتكوّن النيتروزامين المسرطن.</p>
+          <p class="risk-line"><b>المخاطر التشغيلية:</b> دليل مباشر على تلوث مصدر المياه بصرف أو أسمدة.</p>
+          <p class="risk-line risk-action"><b>الإجراء:</b> إيقاف التشغيل فوراً / استخدام أغشية RO عالية العزل.</p>
+        </div>
+      </div>
+      <div class="risk-card">
+        <button class="risk-head">
+          <span class="risk-title">⚠️ الصوديوم (Sodium)</span>
+          <span class="risk-chevron">›</span>
+        </button>
+        <div class="risk-body">
+          <p class="risk-line"><b>الحد المرجعي:</b> 20 mg/L (قليل الصوديوم) – 200 mg/L (عام)</p>
+          <p class="risk-line"><b>المخاطر الصحية:</b> مخاطر على مرضى ضغط الدم المرتفع والكلى.</p>
+          <p class="risk-line"><b>المخاطر التشغيلية:</b> تأثير غير مرغوب على طعم المياه المنتجة (Saline taste).</p>
+          <p class="risk-line risk-action"><b>الإجراء:</b> تعديل خلط المياه المفلترة وإعادة توازن الأملاح.</p>
+        </div>
+      </div>
+      <div class="risk-card">
+        <button class="risk-head">
+          <span class="risk-title">⚠️ الحديد والمنغنيز (Iron & Manganese)</span>
+          <span class="risk-chevron">›</span>
+        </button>
+        <div class="risk-body">
+          <p class="risk-line"><b>الحد المرجعي:</b> 0.3 mg/L (حديد) / 0.05 mg/L (منغنيز)</p>
+          <p class="risk-line"><b>المخاطر الصحية:</b> طعم معدني مرّ وغير مقبول حسياً.</p>
+          <p class="risk-line"><b>المخاطر التشغيلية:</b> تغيّر لون الماء للبني/الأصفر ونمو بكتيريا الحديد السادة للفلاتر.</p>
+          <p class="risk-line risk-action"><b>الإجراء:</b> صيانة فلاتر الرمل/المنغنيز وأكسدة الحديد قبل الـ RO.</p>
+        </div>
+      </div>
+      <div class="risk-card">
+        <button class="risk-head">
+          <span class="risk-title">⚠️ العسر الكلي (Total Hardness)</span>
+          <span class="risk-chevron">›</span>
+        </button>
+        <div class="risk-body">
+          <p class="risk-line"><b>الحد المرجعي:</b> 500 mg/L</p>
+          <p class="risk-line"><b>المخاطر الصحية:</b> جفاف بالفم وتأثير حسي على التذوق.</p>
+          <p class="risk-line"><b>المخاطر التشغيلية:</b> تراكم تكلسات كربونات الكالسيوم وانسداد خطوط التعبئة والمضخات.</p>
+          <p class="risk-line risk-action"><b>الإجراء:</b> تشغيل وحدة تحلية العسر (Softener) أو خفض نسبة الميكس.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="labs" id="referencesSection" style="border-top:1px solid var(--line);">
+  <div class="labs-inner">
+    <div class="labs-head">
+      <div class="eyebrow">Official References</div>
+      <h2>المراجع الرسمية</h2>
+      <p class="sub" style="margin-bottom:0;">روابط مباشرة للمواصفات واللوائح الفنية الصادرة عن الهيئة السعودية للمواصفات والمقاييس والجودة (GSO/SASO) والهيئة العامة للغذاء والدواء (SFDA)</p>
+    </div>
+    <div class="refs-list">
+      <a class="ref-item" href="https://www.gso.org.sa/store/standards/GSO:651667" target="_blank" rel="noopener">
+        <span class="ref-code">GSO 651667</span>
+        <span class="ref-title">بطاقة بيان مياه الشرب المعبأة (Labelling)</span>
+      </a>
+      <a class="ref-item" href="https://www.gso.org.sa/store/standards/GSO:781255" target="_blank" rel="noopener">
+        <span class="ref-code">GSO 781255</span>
+        <span class="ref-title">مياه الشرب</span>
+      </a>
+      <a class="ref-item" href="https://www.gso.org.sa/store/standards/GSO:781296" target="_blank" rel="noopener">
+        <span class="ref-code">GSO 781296</span>
+        <span class="ref-title">مياه الشرب الشاملة (غير المعبأة)</span>
+      </a>
+      <a class="ref-item" href="https://mcar.sfda.gov.sa/Standards/StandardDetails/1025" target="_blank" rel="noopener">
+        <span class="ref-code">SFDA.FD / GSO 1025</span>
+        <span class="ref-title">اللائحة الفنية لمياه الشرب المعبأة — اشتراطات ومعايير</span>
+      </a>
+      <a class="ref-item" href="https://mcar.sfda.gov.sa/Standards/StandardDetails/2232" target="_blank" rel="noopener">
+        <span class="ref-code">SFDA / 2232</span>
+        <span class="ref-title">المتطلبات والبيانات الإلزامية على بطاقة/ملصق عبوة المياه</span>
+      </a>
+      <a class="ref-item" href="https://mcar.sfda.gov.sa/Standards/StandardDetails/149" target="_blank" rel="noopener">
+        <span class="ref-code">SFDA.FD / GSO 149</span>
+        <span class="ref-title">مياه الشرب غير المعبأة — الحدود الميكروبيولوجية والكيميائية</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="contact-links">
+    <a href="https://www.linkedin.com/in/osamah-abdullah-almohammadi-9a09a9272" target="_blank" rel="noopener">LinkedIn</a>
+    <span class="dot">·</span>
+    <a href="https://wa.me/966590262318" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+  <div style="margin-top:6px;">منبع الجودة — إعداد <span style="color:var(--gold-soft)">Osamah Almohammadi</span> · Quality Tech Specialist</div>
+  <div style="margin-top:4px;font-size:11px;">© 2026 Osamah Almohammadi. جميع الحقوق محفوظة.</div>
+</footer>
+
+<script>
+const terms = [
+["TDS – الأملاح الذائبة الكلية","Total Dissolved Solids","مجموع تركيز المعادن والأملاح الذائبة في الماء، يُقاس بجهاز TDS meter، ويُستخدم كمؤشر أساسي لمطابقة المياه لمواصفة SASO.","مثال: قراءة TDS لعينة مياه منزوعة المعادن جاءت 12 ppm، ضمن الحد المسموح لهذا الصنف، فتم اعتماد النتيجة."],
+["الرقم الهيدروجيني","pH","مقياس درجة حموضة أو قلوية الماء على مقياس من 0 إلى 14، ويجب أن يقع ضمن نطاق محدد حسب نوع المياه (معبأة، معدنية، منزوعة المعادن).","مثال: عينة أظهرت pH = 8.9 تجاوز الحد الأعلى المسموح، فتم إيقاف الدفعة لحين معايرة خط المعالجة."],
+["العكارة","Turbidity","مقياس لمدى وضوح الماء، تنتج عن الجسيمات العالقة، وتُقاس بجهاز Turbidimeter كمؤشر مبكر على كفاءة الترشيح.","مثال: ارتفاع قراءة العكارة فجأة في وردية الإنتاج كان مؤشراً مبكراً على انسداد جزئي في فلتر الكربون."],
+["الكلورة","Chlorination","إضافة الكلور أو مشتقاته لتعقيم الماء والقضاء على الكائنات الدقيقة، مع ضرورة ضبط بقايا الكلور ضمن الحدود المسموحة.","مثال: يُختبر الكلور المتبقي بعد خطوة الكلورة للتأكد من عدم وصوله لخط التعبئة النهائي بتركيز غير مقبول."],
+["التعقيم بالأشعة فوق البنفسجية","UV Disinfection","تعطيل الكائنات الدقيقة عبر التعرض للأشعة فوق البنفسجية دون إضافة مواد كيميائية، شائع في خطوط التعبئة النهائية.","مثال: مراقبة شدة مصباح UV يومياً، وعند انخفاضها عن الحد الأدنى يُستبدل فوراً قبل استئناف التعبئة."],
+["الأوزنة","Ozonation","حقن غاز الأوزون في الماء كمؤكسد قوي للتعقيم وإزالة الروائح والطعم غير المرغوب، مع تحلله الذاتي دون ترك بقايا.","مثال: تُستخدم الأوزنة كخطوة تعقيم أخيرة قبل التعبئة مباشرة لضمان عدم إعادة تلوث المياه المعالجة."],
+["التناضح العكسي","Reverse Osmosis (RO)","تقنية ترشيح بالضغط عبر غشاء شبه منفذ لإزالة الأملاح والشوائب الذائبة، أساس تصنيع المياه منزوعة المعادن.","مثال: انخفاض معدل رفض الأملاح لغشاء RO عن النسبة المعتمدة كان مؤشراً على الحاجة لتنظيف أو استبدال الغشاء."],
+["عسر الماء","Water Hardness","تركيز أملاح الكالسيوم والماغنسيوم في الماء، يؤثر على الطعم وكفاءة المعدات ويُعالج عادة بأنظمة التبادل الأيوني.","مثال: ارتفاع العسر في المياه الخام رفع من معدل استهلاك الملح في أعمدة التبادل الأيوني."],
+["القلوية الكلية","Total Alkalinity","قدرة الماء على معادلة الأحماض، مؤشر على استقرار الـ pH ويرتبط بمحتوى البيكربونات والكربونات.","مثال: تُقاس القلوية دورياً للمياه الجوفية للتنبؤ بسلوك الـ pH بعد خطوات المعالجة اللاحقة."],
+["المياه الجوفية","Groundwater / Aquifer","مياه محصورة تحت سطح الأرض في طبقات صخرية مسامية، تُستخرج عبر آبار وتُعد مصدراً رئيسياً لتعبئة المياه.","مثال: يُجرى تحليل شامل لمياه البئر الجوفي كل ستة أشهر للتأكد من ثبات خصائصه الطبيعية."],
+["مياه الينابيع","Spring Water","مياه تنبع طبيعياً من مصدر جوفي إلى سطح الأرض، وتخضع لاشتراطات خاصة تتعلق بالمصدر وثبات الخصائص الطبيعية.","مثال: يُشترط توثيق إحداثيات النبع ومنطقة الحماية المحيطة به ضمن ملف تسجيل المنتج."],
+["المياه المعدنية الطبيعية","Natural Mineral Water","مياه ذات محتوى معدني ثابت من مصدر جوفي محمي، تُعبأ دون معالجة تُغيّر تركيبها الأصلي حسب مواصفة SASO.","مثال: يُمنع تعديل نسبة المعادن الطبيعية في المياه المعدنية، وأي انحراف عن الملف المرجعي يُعد عدم مطابقة."],
+["التعقيم الحراري","Heat Sterilization / Pasteurization","معالجة حرارية للماء أو العبوات للقضاء على الكائنات الدقيقة، تُستخدم أحياناً في خطوط تعبئة معينة.","مثال: تُعقَّم أغطية العبوات حرارياً قبل التغذية الآلية لتقليل خطر التلوث الميكروبي عند الإغلاق."],
+["التنظيف في الموضع","Clean-in-Place (CIP)","نظام تنظيف وتعقيم خطوط الإنتاج والخزانات آلياً دون تفكيك المعدات، ضروري للحفاظ على السلامة الميكروبية.","مثال: تُنفَّذ دورة CIP كاملة لخزان التخزين بعد كل تعطل غير مخطط له في الخط قبل استئناف الإنتاج."],
+["التلوث الميكروبي","Microbial Contamination","وجود كائنات دقيقة (بكتيريا، فطريات، طحالب) في الماء بما يتجاوز الحدود المسموحة، يُكتشف عبر التحليل المخبري الدوري.","مثال: ظهور نمو طحلبي في خط أنابيب راكد استدعى مراجعة برنامج التنظيف الدوري لذلك الخط."],
+["بكتيريا القولون","Coliform Bacteria","مجموعة بكتيريا تُستخدم كمؤشر على التلوث البرازي أو البيئي في الماء، غيابها شرط أساسي لمطابقة المياه المعبأة.","مثال: أي نتيجة إيجابية لبكتيريا القولون في عينة التعبئة تستوجب حجر الدفعة فوراً وفتح تحقيق."],
+["الطلب الحيوي للأكسجين","Biochemical Oxygen Demand (BOD)","كمية الأكسجين التي تستهلكها الكائنات الدقيقة لتحليل المواد العضوية، مؤشر يُستخدم أساساً في مراقبة مياه الصرف والمعالجة.","مثال: ارتفاع BOD في مياه الصرف الصناعي للمصنع استدعى مراجعة كفاءة وحدة المعالجة قبل التصريف."],
+["الطلب الكيميائي للأكسجين","Chemical Oxygen Demand (COD)","مقياس لكمية الأكسجين اللازمة لأكسدة المواد العضوية وغير العضوية كيميائياً، مكمل لاختبار BOD في تقييم جودة المياه.","مثال: يُقارَن COD وBOD معاً لتقييم نسبة المواد القابلة للتحلل الحيوي في مياه الصرف."],
+["معايرة الأجهزة","Instrument Calibration","التحقق الدوري من دقة أجهزة القياس (pH meter، TDS meter، Turbidimeter) مقابل معايير مرجعية معتمدة لضمان موثوقية النتائج.","مثال: معايرة جهاز الـ pH meter يومياً بمحاليل بفر قياسية قبل بدء أي فحص على عينات الإنتاج."],
+["الإفراج عن الدفعة","Batch Release","القرار الرسمي بالسماح بطرح دفعة إنتاجية للسوق بعد التأكد من مطابقتها لجميع اختبارات الجودة والسلامة المطلوبة.","مثال: لا يتم إفراج أي دفعة تعبئة قبل استلام نتائج الفحص الميكروبي الكامل واعتمادها من مسؤول الجودة."],
+["مواد ملامسة الغذاء","Food Contact Materials (FCM)","المواد المستخدمة في التعبئة (البلاستيك، الأغطية) والتي يجب أن تكون آمنة وغير ناقلة لمواد ضارة إلى الماء.","مثال: يُطلب من مورد العبوات شهادة مطابقة FCM قبل اعتماده كمورد معتمد للمصنع."],
+["ممارسات التصنيع الجيدة","Good Manufacturing Practices (GMP)","مجموعة الاشتراطات الأساسية للنظافة والتشغيل السليم في منشآت التصنيع لضمان سلامة المنتج.","مثال: جولة تدقيق GMP اليومية تشمل النظافة الشخصية للعمال ونظافة أسطح التعبئة."],
+["نظام تحليل المخاطر ونقاط التحكم الحرجة","HACCP","منهجية وقائية لتحديد المخاطر البيولوجية والكيميائية والفيزيائية عبر خط الإنتاج وضبطها عند نقاط التحكم الحرجة.","مثال: خطة HACCP للمصنع تحدد خطوة التعقيم النهائي كنقطة تحكم حرجة رئيسية."],
+["نقطة التحكم الحرجة","Critical Control Point (CCP)","خطوة في العملية الإنتاجية يمكن عندها ضبط أو منع خطر محدد يهدد سلامة المياه، مثل مرحلة الترشيح أو التعقيم.","مثال: تجاوز الحد الحرج لجرعة الأوزون عند نقطة CCP يُفعّل إجراءً تصحيحياً فورياً وتوثيقاً للانحراف."],
+["ISO 22000","نظام إدارة سلامة الغذاء","مواصفة دولية تدمج مبادئ HACCP مع نظام إدارة شامل لضمان سلامة المنتجات الغذائية والمائية عبر سلسلة الإمداد.","مثال: خلال تدقيق ISO 22000 السنوي، تُراجَع سجلات نقاط التحكم الحرجة وبرامج التتبع معاً."],
+["الهيئة السعودية للمواصفات والمقاييس والجودة","SASO","الجهة المختصة بإصدار المواصفات القياسية السعودية للمياه المعبأة والمعدنية، والتحقق من مطابقة المنتجات لها.","مثال: كل دفعة تصنيع تُقارَن نتائجها المخبرية بجدول الحدود الواردة في مواصفة SASO الخاصة بنوع المنتج."],
+["FSSC 22000","نظام معتمد عالمياً لسلامة الغذاء","مخطط اعتماد يبني على ISO 22000 مضافاً إليه اشتراطات إضافية للبرامج التأسيسية، معترف به من مبادرة سلامة الغذاء العالمية GFSI.","مثال: إضافة برنامج مكافحة الغش الغذائي (Food Fraud) كاشتراط إضافي عند التأهل لشهادة FSSC 22000."],
+["تحليل المخاطر","Hazard Analysis","العملية المنهجية لتحديد وتقييم المخاطر المحتملة في كل مرحلة من مراحل معالجة وتعبئة المياه.","مثال: تحليل المخاطر لخط تعبئة جديد كشف احتمال تلوث فيزيائي من شظايا بلاستيكية عند القولبة."],
+["تتبع الدفعات","Batch Traceability","القدرة على تتبع مسار دفعة إنتاجية من المواد الخام حتى المنتج النهائي، ضرورية عند حدوث أي انحراف أو استدعاء.","مثال: رمز الدفعة المطبوع على العبوة يتيح تتبع تاريخ الإنتاج ومصدر العبوات المستخدمة خلال دقائق."],
+["سحب المنتج","Product Recall","إجراء رسمي لسحب دفعة أو منتج من السوق عند اكتشاف عدم مطابقته لمعايير السلامة أو الجودة.","مثال: اكتشاف تجاوز في نتيجة ميكروبية بعد الشحن استدعى تفعيل خطة الاستدعاء لتلك الدفعة من نقاط البيع."],
+["خطة أخذ العينات","Sampling Plan","إجراء موثّق يحدد عدد وتكرار وطريقة سحب العينات من خط الإنتاج لضمان تمثيل دقيق لجودة الدفعة.","مثال: خطة العينات تشترط سحب عينة كل 30 دقيقة من خط التعبئة الجاري إضافة لعينة بداية ونهاية الوردية."],
+["الحد الأقصى المسموح به","Maximum Residue Limit (MRL)","أعلى تركيز مسموح به لمادة معينة (معدن ثقيل، بقايا مطهر) في الماء دون أن يشكل خطراً على السلامة.","مثال: نتيجة تحليل الرصاص في المياه الخام قورنت مباشرة بحد MRL المعتمد قبل اعتماد المصدر."],
+["شهادة التحليل","Certificate of Analysis (CoA)","وثيقة تصدرها المختبر توثّق نتائج الفحوصات الفيزيائية والكيميائية والميكروبية لدفعة معينة مقابل الحدود المعتمدة.","مثال: تُرفَق شهادة CoA مع كل دفعة تصدير كإثبات رسمي لمطابقتها قبل مغادرة المصنع."],
+["التدقيق الداخلي","Internal Audit","مراجعة دورية منظمة لأنظمة الجودة داخل المنشأة للتحقق من الالتزام بالإجراءات الموثقة وتحديد فرص التحسين.","مثال: التدقيق الداخلي الفصلي كشف نقصاً في توثيق سجلات معايرة أحد الأجهزة، فتم فتح إجراء تصحيحي."],
+["الإجراء التصحيحي","Corrective Action (CAPA)","الخطوات المتخذة لمعالجة سبب جذري لمشكلة جودة مكتشفة، ومنع تكرارها مستقبلاً.","مثال: بعد تكرار انحراف العكارة، حُدد السبب الجذري في تأخر استبدال الفلاتر، وعُدّل جدول الصيانة الوقائية."],
+["منع التلوث المتبادل","Cross-Contamination Prevention","الإجراءات والفواصل التشغيلية التي تمنع انتقال ملوثات من مصدر إلى منتج أو خط إنتاج آخر.","مثال: فصل مسار العبوات الفارغة عن مسار المنتج النهائي لتقليل خطر التلوث المتبادل داخل الصالة."],
+["نظام إدارة الجودة","Quality Management System (QMS)","الإطار الشامل للسياسات والإجراءات التي تحكم كيفية إدارة الجودة عبر جميع مراحل التشغيل داخل المنشأة.","مثال: يوثّق نظام إدارة الجودة في المصنع كل إجراء من استلام المواد الخام حتى الإفراج عن المنتج النهائي."],
+["التعبئة المعقمة","Aseptic Filling","تعبئة المنتج في بيئة معقمة تمنع أي تلوث ميكروبي أثناء عملية التعبئة والتغليف.","مثال: تُراقَب ضغط الهواء داخل غرفة التعبئة المعقمة باستمرار للتأكد من بقائها موجبة الضغط."],
+["سلامة العبوة","Package Integrity","التأكد من خلو العبوة النهائية من أي تسريب أو تلف يؤثر على سلامة المحتوى ومدة صلاحيته.","مثال: اختبار عزم فتح الغطاء (torque test) يُجرى عشوائياً للتأكد من إحكام الإغلاق قبل الشحن."],
+["تدقيق الموردين","Supplier Audit","تقييم منظم لموردي المواد الخام والتعبئة للتحقق من التزامهم بمعايير الجودة والسلامة المتفق عليها.","مثال: تدقيق مورد العبوات البلاستيكية سنوياً يشمل مراجعة شهادات المواد وممارسات التصنيع لديه."],
+["الهيئة العامة للغذاء والدواء","SFDA","الجهة التنظيمية السعودية المسؤولة عن تسجيل واعتماد منشآت ومنتجات المياه المعبأة، ومراقبة مطابقتها ومتابعة السلامة الغذائية بعد طرحها.","مثال: تسجيل منتج مياه جديد يتطلب استكمال ملف SFDA شاملاً التركيب والتحاليل ونظام التتبع قبل الترخيص بالتسويق."],
+["ISO 9001","نظام إدارة الجودة العام","مواصفة دولية عامة لأنظمة إدارة الجودة تركّز على ضبط العمليات، رضا العميل، والتحسين المستمر، وتُستخدم كأساس تنظيمي تُبنى عليه أنظمة أكثر تخصصاً مثل ISO 22000.","مثال: توثيق إجراءات الشكاوى ومراجعة الإدارة سنوياً يُعد جزءاً من متطلبات الحفاظ على شهادة ISO 9001."],
+["الهيئة الخليجية للتقييس","GSO (Gulf Standardization Organization)","جهة تقييس إقليمية تُصدر مواصفات موحدة لدول مجلس التعاون الخليجي، منها مواصفات خاصة بالمياه المعبأة تُعتمد محلياً ضمن أنظمة SASO.","مثال: مواصفة الملصق الغذائي الخليجية تُطبَّق على عبوات المياه المصدَّرة لدول الخليج الأخرى إضافة لمواصفة SASO المحلية."],
+["إرشادات مياه الشرب","WHO Drinking Water Guidelines","إرشادات صادرة عن منظمة الصحة العالمية تحدد قيماً إرشادية للمعايير الفيزيائية والكيميائية والميكروبية لمياه الشرب الآمنة، وتُستخدم كمرجع علمي عالمي تُبنى عليه كثير من المواصفات الوطنية.","مثال: تُستخدم القيم الإرشادية لمنظمة الصحة العالمية كمرجع مقارنة عند دراسة مصدر مياه جديد لم تغطه المواصفة المحلية بالتفصيل."],
+["الدستور الغذائي","Codex Alimentarius","مجموعة معايير ومبادئ توجيهية دولية لسلامة الغذاء أصدرتها منظمتا الفاو والصحة العالمية، تُستخدم كمرجعية عالمية موحدة تسترشد بها المواصفات الوطنية للمياه والأغذية.","مثال: معيار Codex الخاص بالمياه المعدنية الطبيعية يُستخدم كمرجع إضافي عند مقارنة الاشتراطات بين أسواق تصدير مختلفة."],
+["اعتماد المختبرات","ISO/IEC 17025","مواصفة دولية تحدد المتطلبات العامة لكفاءة مختبرات الاختبار والمعايرة، ويضمن اعتماد المختبر بموجبها موثوقية نتائج التحاليل المعتمدة في شهادات المطابقة.","مثال: يُفضَّل التعامل مع مختبر خارجي معتمد بموجب ISO 17025 عند إرسال عينات للتحقق المستقل من نتائج المختبر الداخلي."],
+["شهادة الحلال","Halal Certification","اعتماد يوثّق خلو المنتج ومكوناته وعملية تصنيعه من أي مخالفات شرعية، ويُطلب غالباً للمنتجات الغذائية والمائية المصدَّرة لأسواق معينة.","مثال: تدقيق شهادة الحلال يراجع مصدر المواد المساعدة المستخدمة في التعبئة والتأكد من خلوها من أي تعارض شرعي."],
+["منطقة حماية المصدر","Source Protection Zone","نطاق جغرافي محدد حول مصدر المياه (بئر أو نبع) تُفرض فيه قيود على الأنشطة المحيطة لمنع وصول أي ملوثات إلى المصدر قبل استخراج المياه.","مثال: منع إنشاء أي منشأة صناعية ضمن نطاق حماية المصدر المحدد حول بئر التزويد الرئيسي للمصنع."],
+["الترخيص البيئي","Environmental Compliance Permit","تصريح رسمي من الجهات البيئية المختصة يُثبت التزام المنشأة باشتراطات التصريف والانبعاثات وإدارة النفايات الناتجة عن عمليات المعالجة والتعبئة.","مثال: تجديد الترخيص البيئي السنوي يتطلب تقديم تقرير مطابقة لمواصفات تصريف مياه الغسيل الناتجة عن تنظيف الخطوط."],
+["مطابقة بطاقة البيان","Label Compliance","التزام الملصق الموجود على عبوة المياه بجميع البيانات الإلزامية (المصدر، التركيب، تاريخ الإنتاج والانتهاء، رقم الدفعة) وفق اشتراطات SFDA وSASO.","مثال: مراجعة تصميم ملصق جديد قبل الطباعة للتأكد من مطابقته الكاملة لبيانات SFDA الإلزامية قبل اعتماد الطباعة."],
+];
+
+const list = document.getElementById('list');
+const counter = document.getElementById('counter');
+
+function render(items){
+  list.innerHTML = '';
+  items.forEach(([ar,en,def,ex], i)=>{
+    const div = document.createElement('div');
+    div.className = 'term';
+    div.innerHTML = `
+      <div class="term-head">
+        <div>
+          <div class="term-name">${ar}</div>
+          <div class="term-en">${en}</div>
+        </div>
+        <div class="term-num">${String(i+1).padStart(2,'0')}</div>
+      </div>
+      <div class="term-def">
+        ${def}
+        <div class="example"><b>مثال تطبيقي:</b> ${ex.replace(/^مثال:\s*/,'')}</div>
+      </div>
+    `;
+    div.addEventListener('click', ()=> div.classList.toggle('open'));
+    list.appendChild(div);
+  });
+  counter.textContent = `عرض ${items.length} من أصل ${terms.length} مصطلحاً`;
+}
+
+document.getElementById('search').addEventListener('input', (e)=>{
+  const q = e.target.value.trim().toLowerCase();
+  const filtered = terms.filter(([ar,en,def,ex])=>
+    ar.toLowerCase().includes(q) || en.toLowerCase().includes(q) || def.toLowerCase().includes(q)
+  );
+  render(filtered);
+});
+
+document.getElementById('quizBtn').addEventListener('click', (e)=>{
+  document.body.classList.toggle('quiz-mode');
+  e.target.classList.toggle('active');
+});
+
+render(terms);
+
+/* ---- Risk accordion ---- */
+document.querySelectorAll('.risk-head').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    btn.closest('.risk-card').classList.toggle('open');
+  });
+});
+
+/* ---- Sticky quick nav: scroll-to + active highlight ---- */
+const qnButtons = document.querySelectorAll('.qn-btn');
+const qnTargets = [...qnButtons].map((b) => document.getElementById(b.dataset.target)).filter(Boolean);
+
+qnButtons.forEach((btn) => {
+  btn.addEventListener('click', () => {
+    const target = document.getElementById(btn.dataset.target);
+    if (!target) return;
+    const navHeight = document.getElementById('quicknav').offsetHeight;
+    const y = target.getBoundingClientRect().top + window.scrollY - navHeight - 8;
+    window.scrollTo({ top: y, behavior: 'smooth' });
+  });
+});
+
+if ('IntersectionObserver' in window && qnTargets.length) {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        const id = entry.target.id;
+        qnButtons.forEach((b) => b.classList.toggle('active', b.dataset.target === id));
+      }
+    });
+  }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+  qnTargets.forEach((t) => observer.observe(t));
+}
+</script>
+
+</body>
+</html>
